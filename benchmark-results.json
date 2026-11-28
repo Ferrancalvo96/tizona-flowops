@@ -1,0 +1,58 @@
+{
+  "dataset": "synthetic, hand-authored",
+  "mode": "rules",
+  "accuracy": 0.9,
+  "elapsed_seconds": 0.059,
+  "cases": [
+    {
+      "message": "Need a quote",
+      "expected": "sales",
+      "actual": "sales"
+    },
+    {
+      "message": "Pricing for a demo",
+      "expected": "sales",
+      "actual": "sales"
+    },
+    {
+      "message": "Urgent quote",
+      "expected": "sales",
+      "actual": "sales"
+    },
+    {
+      "message": "Refund requested",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "message": "Product broken",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "message": "Login error",
+      "expected": "support",
+      "actual": "support"
+    },
+    {
+      "message": "Hello there",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "message": "Quote and refund",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "message": "Can someone call me?",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "message": "Interested in a partnership",
+      "expected": "sales",
+      "actual": "review"
+    }
+  ]
+}
